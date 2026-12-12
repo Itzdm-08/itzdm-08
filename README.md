@@ -1,16 +1,9 @@
 # Dhairya Mishra
 
-\<div align="center">
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:243B55&height=190&section=header&text=DHAIRYA%20MISHRA&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20%7C%20BUILDER%20%7C%20PROBLEM%20SOLVER&descAlignY=60&descSize=13](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:161B22,100:243B55\&height=190\&section=header\&text=DHAIRYA%20MISHRA\&fontSize=42\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=DEVELOPER%20%7C%20BUILDER%20%7C%20PROBLEM%20SOLVER\&descAlignY=60\&descSize=13)" width="100%"/>
 
 ### Building things that solve real-world problems.
 
 \
-
-
-\</div>
-
 ---
 
 ## 👨‍💻 About Me
@@ -43,29 +36,11 @@ I enjoy experimenting with ideas, developing projects and learning by building t
 
 🔗 [**View Repository**](https://github.com/dhairyamishra70-hash/Operation-Overwatch)
 
-### 💊 AutoMed
-
-*An Arduino-based automated medicine dispensing system.*
-
-- Four-compartment medicine dispensing design.
-- Stepper motor-based dispensing mechanism.
-- RTC-based medication scheduling.
-- Sensor integration and medicine monitoring.
-- Combines embedded systems with practical automation.
-
-*Built around the idea of making medication management more convenient.*
-
----
-
 ## 🛠️ Tech Stack
 
 **Languages**
-
-\<p> \<img src="[https://skillicons.dev/icons?i=java,python](https://skillicons.dev/icons?i=java,python)" /> \</p>
-
-**Tools & Technologies**
-
-\<p> \<img src="[https://skillicons.dev/icons?i=arduino,git,github,vscode,linux](https://skillicons.dev/icons?i=arduino,git,github,vscode,linux)" /> \</p>
+- Python (Basic to Intermediate)
+- Java (Basic)
 
 **Areas of Interest**
 
@@ -77,19 +52,6 @@ I enjoy experimenting with ideas, developing projects and learning by building t
 
 ---
 
-## 📊 GitHub Statistics
-
-\<div align="center">
-
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=dhairyamishra70-hash&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF](https://github-readme-stats.vercel.app/api?username=dhairyamishra70-hash\&show_icons=true\&theme=github_dark\&hide_border=true\&bg_color=0D1117\&title_color=58A6FF\&icon_color=58A6FF)" />
-
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=dhairyamishra70-hash&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF](https://github-readme-stats.vercel.app/api/top-langs/?username=dhairyamishra70-hash\&layout=compact\&theme=github_dark\&hide_border=true\&bg_color=0D1117\&title_color=58A6FF)" />
-
-\<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=dhairyamishra70-hash&theme=github-dark-blue&hide_border=true&background=0D1117](https://github-readme-streak-stats.herokuapp.com/?user=dhairyamishra70-hash\&theme=github-dark-blue\&hide_border=true\&background=0D1117)" />
-
-\</div>
-
----
 
 ## 🎯 What I'm Working Towards
 
@@ -102,12 +64,7 @@ I enjoy experimenting with ideas, developing projects and learning by building t
 
 ---
 
-\<div align="center">
-
 ### THINK. BUILD. LEARN. REPEAT.
 
 *Building today. Improving tomorrow.*
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:243B55,50:161B22,100:0D1117&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:243B55,50:161B22,100:0D1117\&height=100\&section=footer)" width="100%"/>
-
-\</div>
