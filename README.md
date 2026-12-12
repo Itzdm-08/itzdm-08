@@ -3,7 +3,7 @@
 
 ### Building things that solve real-world problems.
 
-\
+
 ---
 
 ## 👨‍💻 About Me
