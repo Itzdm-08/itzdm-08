@@ -36,6 +36,7 @@ I enjoy experimenting with ideas, developing projects and learning by building t
 
 🔗 [**View Repository**](https://github.com/dhairyamishra70-hash/Operation-Overwatch)
 
+<hr>
 ## 🛠️ Tech Stack
 
 **Languages**
